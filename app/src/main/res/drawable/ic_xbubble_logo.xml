@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Latar utama gelap kebiruan -->
+    <path
+        android:fillColor="#0B1324"
+        android:pathData="M24,12 L84,12 A12,12 0 0,1 96,24 L96,84 A12,12 0 0,1 84,96 L24,96 A12,12 0 0,1 12,84 L12,24 A12,12 0 0,1 24,12 Z" />
+
+    <!-- Lingkaran bubble utama aksen cyan -->
+    <path
+        android:fillColor="#132544"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="4"
+        android:pathData="M54,24 A28,28 0 1,1 53.9,24 Z" />
+
+    <!-- Bubble kecil pelengkap di kanan atas -->
+    <path
+        android:fillColor="#818CF8"
+        android:pathData="M75,27 A8,8 0 1,1 74.9,27 Z" />
+
+    <!-- Simbol X di tengah bubble -->
+    <path
+        android:strokeColor="#F8FAFC"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:pathData="M43,43 L65,65 M65,43 L43,65" />
+
+</vector>
